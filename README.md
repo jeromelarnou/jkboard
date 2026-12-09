@@ -34,4 +34,4 @@ Live and maintained. This repository documents the project.
 
 ## Author
 
-Jérôme Larnou — [JK Design](https://youmyapp.com/), Paris.
+Jérôme Larnou — Paris France.
